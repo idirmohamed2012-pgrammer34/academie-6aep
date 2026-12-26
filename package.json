@@ -1,0 +1,18 @@
+{
+  "name": "academie-6aep",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:eleve": "npm run dev -w apps/eleve",
+    "dev:suivi": "npm run dev -w apps/suivi",
+    "build:eleve": "npm run build -w apps/eleve",
+    "build:suivi": "npm run build -w apps/suivi",
+    "build": "npm run build -w packages/shared && npm run build -w apps/eleve && npm run build -w apps/suivi"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
